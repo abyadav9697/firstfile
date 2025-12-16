@@ -1,0 +1,133 @@
+======================================================================
+PII ANALYSIS REPORT
+======================================================================
+
+SUMMARY
+----------------------------------------
+  Names found:          51
+  SSNs found:           48
+  Credit Cards found:   5
+  Bank Accounts found:  1
+  Total PII items:      105
+
+
+CREDIT CARDS DETECTED
+----------------------------------------
+  Line 2: ************9063
+  Line 3: ************0950
+  Line 4: ***********4911
+  Line 5: *********2291
+  Line 6: ***********8768
+
+NAMES DETECTED
+----------------------------------------
+  Line 2: S. Gooch
+  Line 3: A. Hunt
+  Line 4: A. McCartney
+  Line 5: B. Lawton
+  Line 13: R. Rivers
+  Line 14: P. Coleman
+  Line 15: E. Hood
+  Line 16: D. Beck
+  Line 17: L. Mosher
+  Line 18: P. Soliz
+  Line 19: S. Cochran
+  Line 20: R. Morgan
+  Line 21: M. Judkins
+  Line 22: J. Mathews
+  Line 23: L. Andrews
+  Line 24: J. Johnson
+  Line 25: B. Stanko
+  Line 26: S. Bryant
+  Line 27: M. Flaherty
+  Line 28: C. Hunter
+  Line 31: J. Cooper
+  Line 34: B. Mercado
+  Line 39: J. Stump
+  Line 41: J. Emerson
+  Line 42: J. Gunn
+  Line 46: R. Johnson
+  Line 50: A. Norris
+  Line 52: L. Grant
+  Line 53: D. Tinnin
+  Line 54: R. Bramlett
+  Line 55: R. Hein
+  Line 56: M. Watson
+  Line 57: E. Goodwin
+  Line 58: A. Fontana
+  Line 59: H. Hughes
+  Line 60: E. Hults
+  Line 61: M. Begley
+  Line 62: A. Benner
+  Line 63: K. Green
+  Line 64: O. Wolfe
+  Line 65: V. Wright
+  Line 66: P. Epstein
+  Line 67: F. Fee
+  Line 68: C. Miller
+  Line 69: G. Siegel
+  Line 70: H. Lloyd
+  Line 71: M. Graham
+  Line 72: C. Mcrae
+  Line 73: H. Pittman
+  Line 74: D. Llamas
+  Line 75: P. Patton
+
+BANK ACCOUNTS DETECTED
+----------------------------------------
+  Line 6: *******-432
+
+SSNS DETECTED
+----------------------------------------
+  Line 12: XXX-XX-4626
+  Line 13: XXX-XX-6192
+  Line 14: XXX-XX-9634
+  Line 15: XXX-XX-1260
+  Line 16: XXX-XX-8009
+  Line 17: XXX-XX-5464
+  Line 18: XXX-XX-2922
+  Line 19: XXX-XX-5480
+  Line 20: XXX-XX-1391
+  Line 21: XXX-XX-7607
+  Line 22: XXX-XX-2373
+  Line 23: XXX-XX-4023
+  Line 24: XXX-XX-8113
+  Line 25: XXX-XX-4043
+  Line 26: XXX-XX-5314
+  Line 27: XXX-XX-9329
+  Line 28: XXX-XX-2695
+  Line 31: XXX-XX-2460
+  Line 34: XXX-XX-1486
+  Line 39: XXX-XX-1479
+  Line 41: XXX-XX-1612
+  Line 42: XXX-XX-0984
+  Line 46: XXX-XX-4298
+  Line 50: XXX-XX-0987
+  Line 52: XXX-XX-6722
+  Line 53: XXX-XX-2768
+  Line 54: XXX-XX-2911
+  Line 55: XXX-XX-7842
+  Line 56: XXX-XX-4399
+  Line 57: XXX-XX-6330
+  Line 58: XXX-XX-8478
+  Line 59: XXX-XX-7004
+  Line 60: XXX-XX-3120
+  Line 61: XXX-XX-7389
+  Line 62: XXX-XX-7330
+  Line 63: XXX-XX-9477
+  Line 64: XXX-XX-7639
+  Line 65: XXX-XX-3185
+  Line 66: XXX-XX-4021
+  Line 67: XXX-XX-1934
+  Line 68: XXX-XX-8635
+  Line 69: XXX-XX-4757
+  Line 70: XXX-XX-8237
+  Line 71: XXX-XX-8362
+  Line 72: XXX-XX-4451
+  Line 73: XXX-XX-5835
+  Line 74: XXX-XX-8325
+  Line 75: XXX-XX-8911
+
+======================================================================
+END OF REPORT
+======================================================================
